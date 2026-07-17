@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://penningjoy.github.io/">🌐 Portfolio</a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/penningjoy/">💼 LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/joydeepbanerjee/">💼 LinkedIn</a> &nbsp;•&nbsp;
   <a href="mailto:joydeepbanerjee2@gmail.com">✉️ Email</a>
 </p>
 
